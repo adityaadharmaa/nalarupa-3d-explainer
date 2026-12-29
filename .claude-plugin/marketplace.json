@@ -1,0 +1,14 @@
+{
+  "name": "nalarupa-lab-marketplace",
+  "owner": {
+    "name": "Aditya Dharma"
+  },
+  "plugins": [
+    {
+      "name": "nalarupa-3d-explainer",
+      "source": "./",
+      "description": "Creative Director, Scriptwriter, dan Technical Engineer animasi 3D edukasi untuk channel Nalarupa Lab (Remotion v4 + Three.js 60 FPS).",
+      "version": "2.3.0"
+    }
+  ]
+}
